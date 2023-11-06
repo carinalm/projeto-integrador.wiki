@@ -1,5 +1,5 @@
 # Projeto cidade INFO
-
+Esse é um projeto sobre cidades que integra a cidade de Amarante PI,onde coletamos informações para o desenvolvimento do site.
 # Equipe
 | Nome  |Responsabilidade |E-mail |Github
 | ------------- | ------------- | -------------| -------------
