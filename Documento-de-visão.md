@@ -1,8 +1,8 @@
 # 1. Introdução
 # 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do Projeto Integrador
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do Projeto Integrador.
 # 1.2 Escopo
-Este projeto tem como finalidade suprir a necessidade de conhecimento para com as diversidades etnológicas das cidades referente a vida acadêmica dos alunos da escola IFPI Campus Angical.
+Unir conhecimento de programação web com a disciplina de geografia.
 
 Buscamos uma solução em um website para agregar uma gama de informações concebidas pelos alunos para a população em geral da área.
 # 1.3 Visão geral
