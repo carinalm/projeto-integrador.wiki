@@ -1,6 +1,6 @@
 # 1. Introdução
 # 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do Projeto Integrador.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de um website
 # 1.2 Escopo
 Unir informações e conhecimento de programação web com a disciplina de geografia.
 # 1.3 Visão geral
