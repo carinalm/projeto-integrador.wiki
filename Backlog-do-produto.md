@@ -5,11 +5,11 @@
 # Tarefas
 | id |Tarefa |Status
 | ------------- | ------------- | -------------
-| 001  | Revisar página home  |Concluída
-| 002  | Revisar o desenvolvimento das telas  |Concluída   
-| 003 | Revisar o desenvolvimento das telas  |Concluída 
-| 004  | Revisar os protótipos das telas |Concluída
-| 005  |Revisar o documento de visão  |Concluída
+| 001  |Criar página home |Concluída
+| 002  | Criar telas o que comer, o que fazer e onde ficar |Concluída   
+| 003 | Criar telas o que comer, o que fazer e onde ficar |Concluída 
+| 004  | Modificar o template do bootstrap |Concluída
+| 005  |Documento de Visão  |Concluída
 | 006 | Revisar página home  |Concluída
 | 007  | Revisar o desenvolvimento das telas  |Concluída   
 | 008 | Revisar o desenvolvimento das telas  |Concluída 
